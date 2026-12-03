@@ -1,0 +1,25 @@
+# Core ML & Reranking Stack (pinned for full compatibility with Jina v1, ModernBERT, BGE-v2-m3, mxbai-v2, and Qwen3-Reranker)
+torch>=2.4.0
+transformers==4.57.3
+sentence-transformers>=5.0.0
+datasets>=3.0.0
+huggingface-hub>=0.30.0,<1.0
+accelerate>=1.0.0
+einops>=0.8.0
+
+# Stage-1 Retrieval (BM25 + Qdrant Sparse / SPLADE)
+qdrant-client>=1.12.0
+rank-bm25>=0.2.2
+scipy>=1.13.0
+
+# Serving Optimization & Quantization
+onnx>=1.16.0
+onnxruntime>=1.19.0
+
+# Data Processing, Statistics & Publication Figures
+numpy>=1.26.0
+pandas>=2.2.0
+pyarrow>=16.0.0
+matplotlib>=3.9.0
+requests>=2.32.0
+tqdm>=4.66.0
